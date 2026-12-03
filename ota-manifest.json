@@ -1,0 +1,16 @@
+{
+  "appName": "Roxy",
+  "version": "1.1.31",
+  "otaVersion": "1.1.31",
+  "buildTime": "2026-12-03T19:59:23.338Z",
+  "bundleFile": "roxy-ota.enc",
+  "bundleUrl": "https://matteorichardgaudino.github.io/Roxy-web/roxy-ota.enc",
+  "sha256": "96b8a415f31bd97294a499db329c16c69245c55c1b09b258ecb9566757e06562",
+  "sizeBytes": 789752,
+  "vrmAssetsHash": "de12408609e72fb19b61c56f35146bdc18f2372e0f3f93079653572090647580",
+  "authCheck": {
+    "salt": "bCbRazTt5Iadt45JcfLVRw==",
+    "iv": "lUPmWIdU6oaivaKU",
+    "data": "ZRN6rQjhhD+8tnPtOwMGPdqJfEWzaPuyAyZsu/Y="
+  }
+}
