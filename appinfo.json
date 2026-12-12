@@ -1,0 +1,34 @@
+{
+  "id": "com.roxy.stream",
+  "version": "1.1.29",
+  "vendor": "Roxy",
+  "type": "web",
+  "main": "index.html",
+  "title": "Roxy",
+  "icon": "assets/webos-icon.png",
+  "largeIcon": "assets/webos-largeIcon.png",
+  "iconColor": "#000000",
+  "bgColor": "#000000",
+  "bgImage": "assets/bgImage.png",
+  "splashBackground": "assets/splashBackground.png",
+  "uiRevision": "2",
+  "resolution": "1920x1080",
+  "handlesRelaunch": false,
+  "disableBackHistoryAPI": true,
+  "supportTouchMode": false,
+  "allowAudioGuidance": false,
+  "allowThirdPartyScript": true,
+  "trustLevel": "default",
+  "requiredPermissions": [
+    "media.operation",
+    "media.controller",
+    "system.storage",
+    "settings.read",
+    "settings.query",
+    "tv.display"
+  ],
+  "requiredACG": [],
+  "accessibility": {
+    "audioGuidance": false
+  }
+}
