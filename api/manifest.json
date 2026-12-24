@@ -1,0 +1,15 @@
+{
+  "id": "com.roxy.stream",
+  "version": "1.2.2",
+  "type": "web",
+  "title": "Roxy",
+  "appDescription": "Roxy - Client Streaming OLED per LG webOS (Film, Serie TV, Anime e Community)",
+  "iconUri": "https://matteorichardgaudino.github.io/Roxy-web/assets/icon.png",
+  "sourceUrl": "https://github.com/MatteoRichardGaudino/Roxy-web",
+  "rootRequired": false,
+  "ipkUrl": "https://github.com/MatteoRichardGaudino/Roxy-web/releases/download/release-68/com.roxy.stream_1.2.2_all.ipk",
+  "ipkHash": {
+    "sha256": "2495baf577acf8fe6c616eba98c48a3bf42842d50a81259be23e7e6c74eda5de"
+  },
+  "ipkSize": 12550760
+}
