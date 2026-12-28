@@ -1,0 +1,45 @@
+{
+  "releaseTitle": "Roxy Release #71",
+  "releaseTag": "release-71",
+  "releaseCounter": 71,
+  "updatedAt": "2026-12-28T13:00:14.052Z",
+  "versions": {
+    "windows": "1.2.2",
+    "macos": "1.1.5",
+    "webos": "1.2.5",
+    "android": "1.2.2",
+    "ios": "1.2.3",
+    "ota": "1.2.5"
+  },
+  "authCheck": {
+    "salt": "0wW+kGt113vHlqa0hVSS0g==",
+    "iv": "0wBJj0Fsq07Hqr71",
+    "data": "eY2XfpqG+F0aUWWZbZI+FzB5B0jmmtubl2KS0L8="
+  },
+  "downloads": {
+    "Roxy-Setup-1.2.2.exe": {
+      "originalName": "Roxy-Setup-1.2.2.exe",
+      "ext": ".exe",
+      "url": "https://github.com/MatteoRichardGaudino/Roxy-web/releases/download/release-71/Roxy-Setup-1.2.2.exe",
+      "version": "1.2.2"
+    },
+    "Roxy-Portable-1.2.2.exe": {
+      "originalName": "Roxy-Portable-1.2.2.exe",
+      "ext": ".exe",
+      "url": "https://github.com/MatteoRichardGaudino/Roxy-web/releases/download/release-71/Roxy-Portable-1.2.2.exe",
+      "version": "1.2.2"
+    },
+    "Roxy-1.1.5.dmg": {
+      "originalName": "Roxy-1.1.5.dmg",
+      "ext": ".dmg",
+      "url": "https://github.com/MatteoRichardGaudino/Roxy-web/releases/download/release-71/Roxy-1.1.5.dmg",
+      "version": "1.1.5"
+    },
+    "com.roxy.stream_1.2.5_all.ipk": {
+      "originalName": "com.roxy.stream_1.2.5_all.ipk",
+      "ext": ".ipk",
+      "url": "https://github.com/MatteoRichardGaudino/Roxy-web/releases/download/release-71/com.roxy.stream_1.2.5_all.ipk",
+      "version": "1.2.5"
+    }
+  }
+}
